@@ -14,5 +14,5 @@ function tinhToanHinhChuNhat(chieuDai: number, chieuRong: number): HinhChuNhat {
 }
 
 const ketQua = tinhToanHinhChuNhat(5, 8);
-console.log(ketQua.chuVi); // 26
-console.log(ketQua.dienTich); // 40
+console.log(ketQua.chuVi);
+console.log(ketQua.dienTich);
